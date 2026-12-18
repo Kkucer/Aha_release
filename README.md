@@ -1,6 +1,6 @@
-# 阿哈提醒 3.1.0
+# 阿哈提醒 3.1.1
 
-[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.1.0)
+[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.1.1)
 
 阿哈提醒把日程、待办和通知放在一起。在「今天」写下要做的事，在「日程」看课表和截止日期，在「记录」里找回原文。只在 Mac 上用提醒，可以跳过注册、飞书和模型配置。
 
@@ -8,11 +8,17 @@
 
 1. [打开飞书里的阿哈](https://applink.feishu.cn/client/bot/open?appId=cli_ab8d7ab53db8dcec)，私聊发送「使用阿哈」。
 2. 打开回复里的下载页，安装后点「连接飞书 → 使用阿哈机器人」。粘贴 10 分钟内有效的邀请码，点「绑定邀请码」。
-3. 点「授权并开启读取」，用领取邀请码的同一飞书账号确认。授权通过后自动补录可访问的历史消息。若提示重新授权，可在同一卡片重试。过期后请重新领码。
+3. 核对默认勾选的权限，点「申请权限并开启读取」，用领取邀请码的同一飞书账号在飞书确认。首次连接通过后会自动补录可访问的历史消息。若提示重新授权，可在同一卡片重试。过期后可重新领码。
 
 **组织内已获准使用阿哈的成员无需创建飞书应用。** 每个人只授权读取自己的私聊、群聊和会话资料。只有外部机器人聊天权限的账号受[飞书外部共享限制](https://open.feishu.cn/document/develop-robots/add-bot-to-external-group?lang=zh-CN)，无法通过这个机器人授权读取自己的消息。
 
 安装镜像会跟随 Finder 浅色和深色外观。Mac 和网页登录时可点眼睛显示密码。设置没有待保存输入时可点面板外关闭。
+
+## 3.1.1 更新
+
+- 日历、云文档和会议资料的只读权限默认全选，可以取消。点一次即可向飞书提交所选范围。
+- 组织内已有阿哈使用权限的成员可以直接用共用应用。已有连接可在暂停读取后点「更改阿哈权限」，用原账号补申请。升级保留已有授权。
+- 共用阿哈现有 22 项所需权限可申请。会议活动与录制信息的两项权限待飞书发布。部分权限未获准时，已授权的功能仍可用。
 
 ## 3.1.0 更新
 
@@ -26,24 +32,22 @@
 
 ## 安装和升级
 
-**Mac 版 3.1.0（构建 29）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
+**Mac 版 3.1.1（构建 30）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
 
 | 设备 | 安装镜像 | 压缩包 |
 | --- | --- | --- |
-| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.1.0/Aha-Reminders-3.1.0-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.1.0/Aha-Reminders-3.1.0-macOS-Apple-Silicon.zip) |
-| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.1.0/Aha-Reminders-3.1.0-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.1.0/Aha-Reminders-3.1.0-macOS-Intel.zip) |
+| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.1.1/Aha-Reminders-3.1.1-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.1.1/Aha-Reminders-3.1.1-macOS-Apple-Silicon.zip) |
+| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.1.1/Aha-Reminders-3.1.1-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.1.1/Aha-Reminders-3.1.1-macOS-Intel.zip) |
 
-安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.1.0/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
+安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.1.1/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
 
-- **3.0.2 至 3.0.5** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
+- **3.0.2 至 3.1.0** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
 - **3.0.1** 打开「设置 → 软件更新 → 检查更新」，下载后选择「重启并安装」。
 - **3.0.0** 需要手动升级一次。按 ⌘Q 退出后替换原应用，从「应用程序」启动。可在「关于阿哈提醒」确认版本。
 
 ## 飞书授权与模型费用
 
-默认用上面的「使用阿哈机器人」连接。已有个人授权可以沿用。需要日历、云文档或会议资料时，可展开「使用个人连接与额外权限」，使用 Mac 内置的[飞书官方 CLI](https://github.com/larksuite/cli)另行授权。已暂停的连接仍需本人点「开启读取」。
-
-**日历、云文档和会议资料可分别选择。** 新建专用应用时默认勾选「读取云文档、表格和知识库」，可取消。「读取会议纪要和逐字稿等」单独选择，包含妙记、录制信息、思维笔记和文件下载权限。升级不会自动扩大已有授权。缺少会议权限时，仍可读取已授权的消息和普通云文档形式的会议纪要。
+日历、云文档和会议资料可分别选择。已有个人授权可以沿用。需要使用其他组织的账号时，可以选择个人连接。已暂停的连接在授权后仍需本人点「开启读取」。普通云文档形式的会议纪要可按文档权限读取。
 
 实际可读范围受账号权限、组织审批、飞书索引和文件格式限制。部分文件只能显示文件名。已取回的原文和历史版本保存在本机，删除飞书原文不会自动清除本机副本。
 
