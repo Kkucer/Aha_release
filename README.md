@@ -1,10 +1,19 @@
-# 阿哈提醒 3.0.4
+# 阿哈提醒 3.0.5
 
-[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.0.4)
+[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.0.5)
 
 阿哈提醒把日程、待办和通知放在一起。在「今天」写下要做的事，在「日程」看课表和截止日期，在「记录」里找回原文。只在 Mac 上用提醒，可以跳过注册、飞书和模型配置。
 
-## 3.0.4 有什么新功能
+## 通过飞书开始使用
+
+1. [打开飞书里的阿哈](https://applink.feishu.cn/client/bot/open?appId=cli_ab8d7ab53db8dcec)，私聊发送「使用阿哈」。
+2. 打开回复里的 GitHub 下载页，安装后在首页点「连接飞书」，填入邀请码。
+3. 用发送私聊的飞书账号确认授权，回到阿哈点「开启读取」。邀请码用于核对设备与账号的关系，飞书授权用于读取消息。
+4. 已发布的共用阿哈连接仅用于组织内可使用该应用的用户，读取范围为本人可访问且此次明确授权的私聊、群聊与会话资料。通过外部共享可以私聊机器人时，平台仍不提供外部用户的读取授权。可在设备上使用个人连接。日历、云文档和会议资料也可用个人连接另行授权。
+
+安装镜像会跟随 Finder 浅色和深色外观。Mac 和网页登录时可点眼睛显示密码。设置没有待保存输入时可点面板外关闭。
+
+## 继续可用的功能
 
 - **找回课堂材料。** 开启飞书读取后，阿哈会在后台分批补录授权范围内的历史消息和云文档，之后约每半小时和课后检查新文档。首次补录可能较久，期间仍可使用提醒。在「记录 → 全部 → 云文档」可按课程名或正文搜索。
 - **按天看整理过程。** 在「记录 → 梦境」查看进度、选日期，逐步查看消息整理、浅睡摘录、REM 关联和深睡核对结果。点开出处，可以回看作业要求和后来补充的截止日期。
@@ -12,14 +21,14 @@
 
 ## 安装和升级
 
-**Mac 版 3.0.4（构建 27）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
+**Mac 版 3.0.5（构建 28）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
 
 | 设备 | 安装镜像 | 压缩包 |
 | --- | --- | --- |
-| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.0.4/Aha-Reminders-3.0.4-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.0.4/Aha-Reminders-3.0.4-macOS-Apple-Silicon.zip) |
-| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.0.4/Aha-Reminders-3.0.4-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.0.4/Aha-Reminders-3.0.4-macOS-Intel.zip) |
+| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.0.5/Aha-Reminders-3.0.5-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.0.5/Aha-Reminders-3.0.5-macOS-Apple-Silicon.zip) |
+| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.0.5/Aha-Reminders-3.0.5-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.0.5/Aha-Reminders-3.0.5-macOS-Intel.zip) |
 
-安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.0.4/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
+安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.0.5/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
 
 - **3.0.2 和 3.0.3** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
 - **3.0.1** 打开「设置 → 软件更新 → 检查更新」，下载后选择「重启并安装」。
