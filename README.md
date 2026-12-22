@@ -1,6 +1,6 @@
-# 阿哈提醒 3.2.6
+# 阿哈提醒 3.2.7
 
-[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.2.6)
+[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.2.7)
 
 阿哈提醒把日程、待办和通知放在一起。在「今天」写下要做的事，在「日程」看课表和截止日期，在「记录」里找回原文。只在 Mac 上用提醒，可以跳过注册、飞书和模型配置。
 
@@ -14,24 +14,24 @@
 
 安装镜像会跟随 Finder 浅色和深色外观。Mac 和网页登录时可点眼睛显示密码。设置没有待保存输入时可点面板外关闭。
 
-## Mac 3.2.6 更新
+## Mac 3.2.7 更新
 
-- 按 Tab 进入待办或近期安排时，整列不再出现蓝框。刷新列表、收起首张任务卡或切换到日程、记录和问询时也不会出现焦点外框。
-- 键盘操作保持不变。用 Tab 和 Shift+Tab 切换焦点，在列表里用方向键滚动。选中任务按钮后按回车查看详情，按 Esc 返回。
-- 从 3.2.4 升级还会获得 3.2.5 的闲聊过滤修复。阿哈会跳过单独的欢呼或愿望，继续识别有具体日期的放假通知和作业要求。
+- 群活动开始后，阿哈在原日程上显示「已开始」，停止这场的提醒。确认结束后，活动会从「近期安排」退出，日历保留原安排和依据。
+- 阿哈会在本机核对同群、当天、同一场活动的消息和已获授权的会议卡片。比如比赛开赛后公布最终名次，就能收起比赛。预测、问句、第一轮结束或单独约饭不会收起整场活动。
+- 同一条消息里另有报告要交，待办继续跟进。如果判断有误，可在「日程」打开该活动，点「提醒记录 → 恢复到列表」。
 
 ## 安装和升级
 
-**Mac 版 3.2.6（构建 37）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
+**Mac 版 3.2.7（构建 38）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
 
 | 设备 | 安装镜像 | 压缩包 |
 | --- | --- | --- |
-| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.6/Aha-Reminders-3.2.6-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.6/Aha-Reminders-3.2.6-macOS-Apple-Silicon.zip) |
-| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.6/Aha-Reminders-3.2.6-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.6/Aha-Reminders-3.2.6-macOS-Intel.zip) |
+| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/Aha-Reminders-3.2.7-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/Aha-Reminders-3.2.7-macOS-Apple-Silicon.zip) |
+| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/Aha-Reminders-3.2.7-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/Aha-Reminders-3.2.7-macOS-Intel.zip) |
 
-安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.2.6/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
+安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
 
-- **3.0.2 至 3.2.5** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
+- **3.0.2 至 3.2.6** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
 - **3.0.1** 打开「设置 → 软件更新 → 检查更新」，下载后选择「重启并安装」。
 - **3.0.0** 需要手动升级一次。按 ⌘Q 退出后替换原应用，从「应用程序」启动。可在「关于阿哈提醒」确认版本。
 
