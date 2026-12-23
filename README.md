@@ -1,6 +1,6 @@
-# 阿哈提醒 3.2.7
+# 阿哈提醒 3.2.8
 
-[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.2.7)
+[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.2.8)
 
 阿哈提醒把日程、待办和通知放在一起。在「今天」写下要做的事，在「日程」看课表和截止日期，在「记录」里找回原文。只在 Mac 上用提醒，可以跳过注册、飞书和模型配置。
 
@@ -14,24 +14,29 @@
 
 安装镜像会跟随 Finder 浅色和深色外观。Mac 和网页登录时可点眼睛显示密码。设置没有待保存输入时可点面板外关闭。
 
-## Mac 3.2.7 更新
+## Mac 3.2.8 更新
 
-- 群活动开始后，阿哈在原日程上显示「已开始」，停止这场的提醒。确认结束后，活动会从「近期安排」退出，日历保留原安排和依据。
-- 阿哈会在本机核对同群、当天、同一场活动的消息和已获授权的会议卡片。比如比赛开赛后公布最终名次，就能收起比赛。预测、问句、第一轮结束或单独约饭不会收起整场活动。
-- 同一条消息里另有报告要交，待办继续跟进。如果判断有误，可在「日程」打开该活动，点「提醒记录 → 恢复到列表」。
+在 Mac 的「设置 → SpringSense Homework」选择「连接并自动导入」，阿哈会立即加入待交作业、同步可用的预计用时及已交作业的参考用时。之后约每分钟核对一次，不用再逐项勾选。
+
+- 已连接的用户保留原设置。打开「自动加入新作业」会立即补齐待交作业，打开「自动同步参考用时」会立即同步用时。
+- 只需跟进提交状态时，可选「仅核对提交」。阿哈保留手动完成和手填用时，不会替你提交作业。
+
+[手机安装页](https://aha.517group.cn/mobile) · [安卓 APK](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-39-Android.apk) · [安卓校验值](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/SHA256SUMS-Android)
+
+SpringSense 由 Mac 读取。手机通过已连接的 Mac 同步提醒。
 
 ## 安装和升级
 
-**Mac 版 3.2.7（构建 38）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
+**Mac 版 3.2.8（构建 39）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
 
 | 设备 | 安装镜像 | 压缩包 |
 | --- | --- | --- |
-| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/Aha-Reminders-3.2.7-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/Aha-Reminders-3.2.7-macOS-Apple-Silicon.zip) |
-| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/Aha-Reminders-3.2.7-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/Aha-Reminders-3.2.7-macOS-Intel.zip) |
+| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-macOS-Apple-Silicon.zip) |
+| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-macOS-Intel.zip) |
 
-安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.2.7/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
+安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
 
-- **3.0.2 至 3.2.6** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
+- **3.0.2 至 3.2.7** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
 - **3.0.1** 打开「设置 → 软件更新 → 检查更新」，下载后选择「重启并安装」。
 - **3.0.0** 需要手动升级一次。按 ⌘Q 退出后替换原应用，从「应用程序」启动。可在「关于阿哈提醒」确认版本。
 
@@ -47,16 +52,12 @@
 
 ## 可选的 SpringSense Homework
 
-安装 SpringSense Homework 后，才会在 Mac 的「设置」中看到「一键连接」。阿哈会自动查找本机接口，必要时打开 SpringSense。首次使用可能需要先在 SpringSense 登录。
-
-新连接默认只核对提交状态。确认已交时停止对应提醒，退回待交时恢复。匹配不清或暂时无法读取时保留提醒。阿哈不会修改或提交作业，也不会把 SpringSense 清单发送给模型。
-
-可以手动「导入作业」，或单独开启「自动加入新作业」。开启后，已有和新增的待交作业都会加入提醒。旧版已关联作业或已开启自动加入的用户会沿用原设置。点「断开连接」可停止核对，已有提醒和用时保留。
+安装并登录 SpringSense Homework 后，在 Mac 设置中选择「连接并自动导入」。两项自动功能可分别关闭。只核对提交状态时也可手动选择要导入的作业。断开后保留已有提醒和用时。
 
 ## 手机和电脑同步
 
 在 Mac 或[网页版](https://aha.517group.cn/)注册阿哈账号。在一台 Mac 上点「多端同步 → 登录并同步」，再用同一账号在 Windows、iPhone、安卓或另一台 Mac 上打开网页版，即可查看安排、添加提醒、延后或完成任务。
 
-**每个账号由一台 Mac 负责同步和系统通知。** 关窗后可继续运行。Mac 休眠、断网或退出时，网页可查看最近的副本，提交的操作等 Mac 上线后确认。网页没有独立的后台推送。时间按北京时间显示。
+**每个账号由一台 Mac 负责同步和系统通知。** 关窗后可继续运行。Mac 休眠、断网或退出时，网页可查看最近的副本，提交的操作等 Mac 上线后确认。时间按北京时间显示。
 
 同步内容包括可见提醒、过去 60 天至未来 120 天的日程和近期记录摘要，标题可能包含通知原文。完整飞书档案、飞书授权和模型密钥留在原 Mac。网页退出后会清除这台设备的登录和离线副本。在原 Mac 的「多端同步」中选择「停用并清除云端副本」，可保留本机记录并清除云端数据。
