@@ -1,6 +1,6 @@
-# 阿哈提醒 3.2.8
+# 阿哈提醒 3.2.9
 
-[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.2.8)
+[打开网页版](https://aha.517group.cn/) · [下载 Mac 版](https://github.com/zMr2010/Aha_release/releases/tag/v3.2.9)
 
 阿哈提醒把日程、待办和通知放在一起。在「今天」写下要做的事，在「日程」看课表和截止日期，在「记录」里找回原文。只在 Mac 上用提醒，可以跳过注册、飞书和模型配置。
 
@@ -14,35 +14,34 @@
 
 安装镜像会跟随 Finder 浅色和深色外观。Mac 和网页登录时可点眼睛显示密码。设置没有待保存输入时可点面板外关闭。
 
-## Mac 3.2.8 更新
+## Mac 3.2.9 更新
 
-在 Mac 的「设置 → SpringSense Homework」选择「连接并自动导入」，阿哈会立即加入待交作业、同步可用的预计用时及已交作业的参考用时。之后约每分钟核对一次，不用再逐项勾选。
+- 飞书首次连接、重新授权和补充权限都由阿哈发起。已使用阿哈的用户可继续使用原连接。
+- 旧个人机器人已停止读取。请在「飞书连接与权限」中选择「用原账号改连阿哈」，用原飞书账号完成验证，再点「恢复同步」。本机提醒、记录和日历会保留。
+- 飞书任务标题会提炼动作和对象。比如，群里通知大家今天 17 点前把物理实验报告的最终版上传到课程群，任务会显示「上传物理实验报告的最终版到课程群」，截止时间单独显示。未开启模型或模型暂时不可用时，本机也能整理。可在详情查看原文，手动改过的标题会保留。
 
-- 已连接的用户保留原设置。打开「自动加入新作业」会立即补齐待交作业，打开「自动同步参考用时」会立即同步用时。
-- 只需跟进提交状态时，可选「仅核对提交」。阿哈保留手动完成和手填用时，不会替你提交作业。
+[手机安装页](https://aha.517group.cn/mobile) · [安卓 APK](https://github.com/zMr2010/Aha_release/releases/download/v3.2.9/Aha-Reminders-3.2.9-40-Android.apk) · [安卓校验值](https://github.com/zMr2010/Aha_release/releases/download/v3.2.9/SHA256SUMS-Android)
 
-[手机安装页](https://aha.517group.cn/mobile) · [安卓 APK](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-39-Android.apk) · [安卓校验值](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/SHA256SUMS-Android)
-
-SpringSense 由 Mac 读取。手机通过已连接的 Mac 同步提醒。
+飞书任务和 SpringSense 作业由 Mac 整理。手机通过已连接的 Mac 同步提醒。
 
 ## 安装和升级
 
-**Mac 版 3.2.8（构建 39）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
+**Mac 版 3.2.9（构建 40）** 适用于 macOS 12.3 及以上版本。在苹果菜单的「关于本机」查看芯片或处理器。打开对应的 DMG，把「阿哈提醒」拖到「应用程序」。也可解压同一架构的 ZIP，两种格式选一种即可。
 
 | 设备 | 安装镜像 | 压缩包 |
 | --- | --- | --- |
-| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-macOS-Apple-Silicon.zip) |
-| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/Aha-Reminders-3.2.8-macOS-Intel.zip) |
+| Apple 芯片 Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.9/Aha-Reminders-3.2.9-macOS-Apple-Silicon.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.9/Aha-Reminders-3.2.9-macOS-Apple-Silicon.zip) |
+| Intel Mac | [下载 DMG](https://github.com/zMr2010/Aha_release/releases/download/v3.2.9/Aha-Reminders-3.2.9-macOS-Intel.dmg) | [下载 ZIP](https://github.com/zMr2010/Aha_release/releases/download/v3.2.9/Aha-Reminders-3.2.9-macOS-Intel.zip) |
 
-安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.2.8/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
+安装包使用本机临时签名，未获 Apple 开发者签名与公证。请确认下载来源，使用 `shasum -a 256 文件名` 与 [SHA256SUMS](https://github.com/zMr2010/Aha_release/releases/download/v3.2.9/SHA256SUMS) 核对。首次运行被拦截时，可按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)处理，无需关闭系统安全保护。
 
-- **3.0.2 至 3.2.7** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
+- **3.0.2 至 3.2.8** 打开「设置 → 热更新」，选择「检查更新」。已选择「自动热更」时，阿哈会在后台下载并验证新版，关闭主窗口后等空闲时重启。也可以选择「仅提醒」或「手动」。
 - **3.0.1** 打开「设置 → 软件更新 → 检查更新」，下载后选择「重启并安装」。
 - **3.0.0** 需要手动升级一次。按 ⌘Q 退出后替换原应用，从「应用程序」启动。可在「关于阿哈提醒」确认版本。
 
 ## 飞书授权与模型费用
 
-日历、云文档和会议资料可分别选择。已有个人授权可以沿用。需要使用其他组织的账号时，可以选择个人连接。新建个人连接后点「申请权限并开启读取」。已暂停的连接补授权后仍需本人恢复同步。Mac 通知仅在系统尚未询问时默认勾选，需在 macOS 另行确认。普通云文档形式的会议纪要可按文档权限读取。
+日历、云文档和会议资料可分别选择。申请权限时请认准阿哈，并使用领取邀请码的飞书账号。已暂停的连接补授权后仍需本人恢复同步。Mac 通知仅在系统尚未询问时默认勾选，需在 macOS 另行确认。普通云文档形式的会议纪要可按文档权限读取。
 
 实际可读范围受账号权限、组织审批、飞书索引和文件格式限制。部分文件只能显示文件名。已取回的原文和历史版本保存在本机，删除飞书原文不会自动清除本机副本。
 
